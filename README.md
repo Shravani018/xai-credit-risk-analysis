@@ -1,4 +1,4 @@
-# 🔍 Explainable Credit Risk Modeling – German Credit Dataset
+## 🔍 Explainable Credit Risk Modeling – German Credit Dataset
 
 <p align="center">
   <img src="https://img.shields.io/badge/Models-LogReg%20|%20Decision%20Tree%20|%20RF%20|%20XGBoost-blue" />
